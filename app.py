@@ -82,8 +82,7 @@ def delete_student(id):
     conn.commit()
     conn.close()
     return jsonify({
-        "message": "Student deleted successfully"
-    }), 200
+        "message": "Student deleted successfully"}),200
 
 
 if __name__ == '__main__':
